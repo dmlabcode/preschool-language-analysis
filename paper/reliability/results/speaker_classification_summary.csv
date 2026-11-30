@@ -1,0 +1,3 @@
+Labels,Utterances,Target Retention (%),Accuracy,F1_Score,Cohens_Kappa
+FEM vs KCHI,1971,79.5,0.8447,0.7969,0.5955
+FEM vs CHI vs KCHI,3572,97.8,0.6013,0.5542,0.3737
