@@ -21,7 +21,7 @@ Download or clone the repository. With [Conda](https://docs.conda.io/projects/co
 
 ```bash
 conda env create -f environment.yml
-conda activate preschool-language
+conda activate auto-ps-language
 python -m pip install --no-build-isolation openai-whisper==20231117
 ```
 
