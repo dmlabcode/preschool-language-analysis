@@ -5,7 +5,7 @@
 From the repository root, activate the [project environment](../../README.md) and install the additional dependencies:
 
 ```bash
-conda activate preschool-language
+conda activate auto-ps-language
 python -m pip install -r paper/reliability/requirements.txt
 ```
 
