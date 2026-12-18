@@ -292,7 +292,7 @@ calc_lm_d <- function(model) {
     # Simple mediation models via psych package (Teacher Fall -> Child Spring -> Spring PLS)
     med_psych_ac <- psych::mediate(
       AC_Standard_Post ~ teacherFall + cohortCode1 + cohortCode2 + (childSpring),
-      data = child, n.iter = 5000, zero = FALSE, use="complete")
+      data = child, n.iter = 5000, zero = FALSE)
     summary(med_psych_ac)
     
     med_psych_ec <- psych::mediate(
